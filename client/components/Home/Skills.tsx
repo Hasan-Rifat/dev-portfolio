@@ -93,24 +93,24 @@ const Skills: React.FC<SkillsProps> = () => {
       progress: "90",
       img: expressjs,
     },
-    {
-      id: 4,
-      title: "GraphQL",
-      progress: "72",
-      img: graphql,
-    },
+    // {
+    //   id: 4,
+    //   title: "GraphQL",
+    //   progress: "72",
+    //   img: graphql,
+    // },
     {
       id: 5,
       title: "Jwt",
       progress: "82",
       img: jwt,
     },
-    {
-      id: 6,
-      title: "Jest",
-      progress: "75",
-      img: jest,
-    },
+    // {
+    //   id: 6,
+    //   title: "Jest",
+    //   progress: "75",
+    //   img: jest,
+    // },
   ];
 
   const databaseSkills = [
@@ -147,18 +147,18 @@ const Skills: React.FC<SkillsProps> = () => {
       progress: "92",
       img: git,
     },
-    {
-      id: 2,
-      title: "docker",
-      progress: "78",
-      img: docker,
-    },
-    {
-      id: 3,
-      title: "aws",
-      progress: "80",
-      img: aws,
-    },
+    // {
+    //   id: 2,
+    //   title: "docker",
+    //   progress: "78",
+    //   img: docker,
+    // },
+    // {
+    //   id: 3,
+    //   title: "aws",
+    //   progress: "80",
+    //   img: aws,
+    // },
     {
       id: 4,
       title: "vercel",
