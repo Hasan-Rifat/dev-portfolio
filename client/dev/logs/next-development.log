@@ -1,0 +1,44 @@
+[01:02:15.125] Browser ERROR   ./app/projects/[id]/page.tsx:3:1
+Module not found: Can't resolve '../../../images/1.png'
+  1 | import React from "react";
+  2 | import Link from "next/link";
+> 3 | import img from "../../../images/1.png";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { MdFeaturedPlayList } from "react-icons/md";
+  5 | import { HiCheckCircle } from "react-icons/hi";
+  6 | import { BsCodeSlash, BsGithub } from "react-icons/bs";
+
+https://nextjs.org/docs/messages/module-not-found
+[01:02:15.125] Browser ERROR   ./app/projects/[id]/page.tsx:3:1
+Module not found: Can't resolve '../../../images/1.png'
+  1 | import React from "react";
+  2 | import Link from "next/link";
+> 3 | import img from "../../../images/1.png";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { MdFeaturedPlayList } from "react-icons/md";
+  5 | import { HiCheckCircle } from "react-icons/hi";
+  6 | import { BsCodeSlash, BsGithub } from "react-icons/bs";
+
+https://nextjs.org/docs/messages/module-not-found
+[01:02:15.225] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.230] Server  ERROR    ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.234] Server  ERROR    ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.249] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.253] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.271] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.274] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.286] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.289] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.301] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.305] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.317] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.320] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.332] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.335] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.349] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.352] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.365] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.368] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.403] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.405] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/run/media/hasanrifat/160ad9c8-16d6-4402-87f4-a2c0049a47d5/backup projects/my/dev-portfolio/app'
+[01:02:15.436] Server  LOG      ✓ Compiled in 171ms
