@@ -8,9 +8,9 @@ type AboutMeProps = {};
 const AboutMe: React.FC<AboutMeProps> = () => {
   const stats = [
     { id: 1, number: "18+", label: "Projects Completed" },
-    { id: 2, number: "5+", label: "Happy Clients" },
+    { id: 2, number: "37+", label: "Five Star Reviews" },
     { id: 3, number: "2+", label: "Years Experience" },
-    { id: 4, number: "100%", label: "Job Success on Upwork" },
+    { id: 4, number: "100%", label: "Job Success Score" },
   ];
 
   return (

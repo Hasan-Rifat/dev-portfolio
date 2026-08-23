@@ -8,6 +8,8 @@ import {
   FaGithub,
   FaTwitter,
   FaFacebookF,
+  FaStar,
+  FaCheckCircle,
 } from "react-icons/fa";
 import { SiUpwork, SiFiverr } from "react-icons/si";
 import Link from "next/link";
@@ -62,6 +64,26 @@ const Hero: React.FC<HeroProps> = () => {
             <span className="inline-block mb-4 px-4 py-1.5 text-xs font-semibold rounded-full bg-primary/10 text-primary border border-primary/20">
               Available for Remote Work
             </span>
+            {/* <div className="flex flex-wrap gap-3 mb-4">
+              <a
+                href="https://www.fiverr.com/developermrifat"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-1.5 text-xs font-semibold rounded-full bg-primary/10 text-primary border border-primary/30 hover:bg-primary/20 transition-colors"
+              >
+                <SiFiverr className="w-3.5 h-3.5" />
+                Fiverr Level 2 &nbsp;·&nbsp; ⭐ 4.9 &nbsp;·&nbsp; 37 Reviews
+              </a>
+              <a
+                href="https://www.upwork.com/freelancers/~01682b0c0a1e968d18"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-1.5 text-xs font-semibold rounded-full bg-primary/10 text-primary border border-primary/30 hover:bg-primary/20 transition-colors"
+              >
+                <SiUpwork className="w-3.5 h-3.5" />
+                Upwork &nbsp;·&nbsp; 100% Job Success
+              </a>
+            </div> */}
             <h5
               className="
             md:text-base
@@ -100,8 +122,8 @@ const Hero: React.FC<HeroProps> = () => {
               real business problems — from AI-powered platforms to SaaS
               products and business websites.
             </p>
-            <div className="flex flex-wrap items-center gap-6">
-              <div className=" flex items-center gap-4  ">
+            <div className="flex flex-wrap items-center gap-3">
+              <div className=" flex items-center gap-2  ">
                 <a href="#work" className="btn">
                   View My Work
                 </a>
@@ -109,12 +131,12 @@ const Hero: React.FC<HeroProps> = () => {
                   Hire Me
                 </a>
               </div>
-              <div className="flex gap-2  sm:ml-3 ">
+              <div className="flex gap-2 ">
                 <Link
                   target="_blank"
                   href="https://github.com/Hasan-Rifat"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
@@ -124,7 +146,7 @@ const Hero: React.FC<HeroProps> = () => {
                   target="_blank"
                   href="https://www.linkedin.com/in/dev-hasan-rifat"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
@@ -134,7 +156,7 @@ const Hero: React.FC<HeroProps> = () => {
                   target="_blank"
                   href="https://www.upwork.com/freelancers/~01682b0c0a1e968d18"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
@@ -144,17 +166,17 @@ const Hero: React.FC<HeroProps> = () => {
                   target="_blank"
                   href="https://www.fiverr.com/developermrifat"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
                   <SiFiverr className="text-sm md:text-[20px]" />
                 </Link>
-                <Link
+                {/* <Link
                   target="_blank"
                   href="https://twitter.com/DevHasan_Rifat"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
@@ -164,12 +186,12 @@ const Hero: React.FC<HeroProps> = () => {
                   target="_blank"
                   href="https://www.facebook.com/Dev.Hasan.Rifat"
                   className="
-                border-primary border-[1px] rounded-full text-primary p-2
+                border-primary border-[1px] rounded-full text-primary p-2 md:p-1.5
                 hover:bg-primary hover:text-[#fff] text-xl
                 "
                 >
                   <FaFacebookF className="text-sm md:text-[20px]" />
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>
