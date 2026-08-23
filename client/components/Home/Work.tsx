@@ -96,7 +96,7 @@ const Work: React.FC<WorkProps> = () => {
     work?.categories.map((item) => item.toLowerCase()),
   );
   const allCategory: any = new Set(data.flat());
-  const unique = ["all", ...allCategory].sort();
+  const unique = ["all", "Ai", ...allCategory].filter((item) => item !== "Ai");
 
   return (
     <section id="work" className="py-[100px] dark:bg-[#212428] bg-[#ebf1f6]">
