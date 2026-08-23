@@ -17,7 +17,11 @@ export default function RootLayout({
         <title>Hasan Rifat — Full Stack MERN &amp; Next.js Developer</title>
         <meta
           name="description"
-          content="Hasan Rifat — Full Stack MERN & Next.js Developer from Bangladesh. Available for remote work worldwide. Specialized in AI integration, SaaS platforms, and business web applications."
+          content="Full Stack Developer from Bangladesh specializing in MERN stack, Next.js, and AI integration. Available for remote work worldwide. Real client projects. 100% Job Success on Upwork."
+        />
+        <meta
+          name="keywords"
+          content="MERN stack developer, Next.js developer, Full Stack developer Bangladesh, Remote developer, React developer, Node.js developer, AI integration, Hasan Rifat"
         />
       </head>
       <body>

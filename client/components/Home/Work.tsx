@@ -22,7 +22,7 @@ const Work: React.FC<WorkProps> = () => {
       categories: ["AI", "SaaS"],
       technology: ["Next.js", "Node.js", "MongoDB", "AI Integration"],
       descriptions:
-        "A modern AI-powered SaaS platform built for real-world business use. Features include user authentication, dashboard, and AI-driven features integrated via API.",
+        "A modern AI-powered SaaS platform built for real-world business use. Features include user authentication, a clean dashboard, and AI-driven functionality integrated via API.",
       fullStack: true,
       img: one,
     },
@@ -41,11 +41,11 @@ const Work: React.FC<WorkProps> = () => {
     {
       id: 3,
       url: "https://www.hirozluxcapital.com",
-      title: "Hiroz Lux Capital — Financial Business Website",
+      title: "Hiroz Lux Capital — Financial Platform",
       categories: ["Business"],
       technology: ["Next.js", "Tailwind CSS", "Node.js"],
       descriptions:
-        "A professional financial services website built for a real client. Clean design, fast performance, and mobile-responsive layout with a focus on trust and credibility.",
+        "A professional financial services website built for a real client. Clean design, fast performance, and fully mobile-responsive — built to establish trust and credibility.",
       fullStack: true,
       img: three,
       githubUrl: "https://github.com/Hasan-Rifat/hiroz-lux-capital",
@@ -57,7 +57,7 @@ const Work: React.FC<WorkProps> = () => {
       categories: ["SaaS"],
       technology: ["Next.js", "Node.js", "REST API"],
       descriptions:
-        "A SaaS platform for professional photo editing services. Features include service listing, order management, and a clean modern UI built for conversion.",
+        "A SaaS platform for professional photo editing services. Features include service listing, order management, and a clean modern UI optimized for conversion.",
       fullStack: true,
       img: four,
       githubUrl: "https://github.com/Hasan-Rifat/photomaxxer",
@@ -69,7 +69,7 @@ const Work: React.FC<WorkProps> = () => {
       categories: ["AI"],
       technology: ["Next.js", "Node.js", "OpenAI API"],
       descriptions:
-        "An AI-powered platform to help businesses track and optimize revenue streams using intelligent insights and data visualization.",
+        "An AI-powered platform that helps businesses track and optimize their revenue streams using intelligent insights and interactive data visualization.",
       fullStack: true,
       img: five,
       githubUrl: "https://github.com/Hasan-Rifat/revenuegpt",
@@ -77,11 +77,11 @@ const Work: React.FC<WorkProps> = () => {
     {
       id: 6,
       url: "https://doctors-portal-2f74a.web.app",
-      title: "Doctors Portal — Healthcare Management System",
+      title: "Doctors Portal — Healthcare System",
       categories: ["Healthcare"],
       technology: ["React.js", "Node.js", "MongoDB", "Firebase Auth"],
       descriptions:
-        "A full-stack healthcare appointment system where patients can book appointments with doctors, manage schedules, and handle secure authentication with Firebase.",
+        "A full-stack healthcare appointment system where patients can book appointments, doctors can manage schedules, and secure authentication is handled via Firebase.",
       fullStack: true,
       img: six,
       githubClientUrl: "https://github.com/Hasan-Rifat/doctors-protal-client",
@@ -96,11 +96,29 @@ const Work: React.FC<WorkProps> = () => {
     work?.categories.map((item) => item.toLowerCase()),
   );
   const allCategory: any = new Set(data.flat());
-  const unique = ["all", "Ai", ...allCategory].filter((item) => item !== "Ai");
+  const unique = ["all", ...allCategory].sort();
 
   return (
     <section id="work" className="py-[100px] dark:bg-[#212428] bg-[#ebf1f6]">
       <div className="lg:container mx-auto px-[5%] py-[0.5%] relative">
+        <div className="text-center mb-10">
+          <h5
+            className="font-semibold text-primary 
+            text-base leading-9 capitalize mb-2"
+          >
+            My Work
+          </h5>
+          <h2
+            className="
+            xl:text-4xl
+            lg:text-[32px] lg:leading-[44px]
+            md:text-[24px] md:leading-[40px]
+            text-[22px] leading-[36px] 
+            dark:text-[#fff] text-secondary font-extrabold"
+          >
+            <span className="dark:text-primary"> Recent</span> Projects
+          </h2>
+        </div>
         {/* portfolio categories */}
         <div className="text-center sm:text-left sm:flex sm:flex-wrap justify-center mb-10 max-w-[45%] mx-auto dark:bg-[#181a1d] bg-[#fff]  shadow-xl rounded-xl py-2   ">
           {theme === "dark" && (

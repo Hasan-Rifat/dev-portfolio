@@ -1,25 +1,49 @@
 "use client";
-import React from "react";
+import React, { useState, useEffect } from "react";
 
 import heroLeftImg from "../../images/aboutme.svg";
 import Image from "next/image";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+import {
+  FaLinkedinIn,
+  FaGithub,
+  FaTwitter,
+  FaFacebookF,
+} from "react-icons/fa";
 import { SiUpwork, SiFiverr } from "react-icons/si";
 import Link from "next/link";
+
+const titles = [
+  "Full Stack Developer",
+  "MERN Stack Specialist",
+  "Next.js Expert",
+  "AI App Developer",
+];
 
 type HeroProps = {};
 
 const Hero: React.FC<HeroProps> = () => {
+  const [titleIndex, setTitleIndex] = useState(0);
+  const [isFading, setIsFading] = useState(false);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIsFading(true);
+      setTimeout(() => {
+        setTitleIndex((prev) => (prev + 1) % titles.length);
+        setIsFading(false);
+      }, 300);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section
       id="home"
       className={`h-screen flex items-center  border-b-[1px] dark:border-accent border-[#0000] dark:bg-[#212428] bg-[#ebf1f6] overflow-hidden`}
-      //bg-[#dde5ef]
     >
       <div className="xl:container mx-auto px-[5%] py-[0.5%] ">
         <div className="md:grid md:grid-cols-8 gap-10 xl:gap-10 2xl:gap-20 md:items-center">
           <div className="md:col-span-4  dark:bg-[#181a1d]  bg-[#fff] p-16 rounded-xl shadow-xl">
-            {/* <Image src={heroLeftImg} alt="hero image" /> */}
             <div className="p-3 relative w-full h-full">
               <Image
                 src={heroLeftImg}
@@ -35,14 +59,17 @@ const Hero: React.FC<HeroProps> = () => {
           md:mt-0 mt-10 
           "
           >
+            <span className="inline-block mb-4 px-4 py-1.5 text-xs font-semibold rounded-full bg-primary/10 text-primary border border-primary/20">
+              Available for Remote Work
+            </span>
             <h5
               className="
-           
             md:text-base
             text-sm
             dark:text-[#fff] text-[#212428] font-semibold"
             >
-              <span className="">Hi, I&apos;m</span> Hasan Rifat
+              <span className="">Hello, I&apos;m</span>{" "}
+              <span className="dark:text-primary">Hasan Rifat</span>
             </h5>
             <h2
               className="
@@ -50,9 +77,15 @@ const Hero: React.FC<HeroProps> = () => {
             lg:text-[32px] lg:leading-[44px]
             md:text-[24px] md:leading-[40px]
             text-[22px] leading-[36px] 
-            dark:text-[#fff] text-secondary font-extrabold"
+            dark:text-[#fff] text-secondary font-extrabold min-h-[52px]
+            transition-all duration-300 ease-in-out"
+              style={{
+                opacity: isFading ? 0 : 1,
+                transform: isFading ? "translateY(8px)" : "translateY(0)",
+              }}
             >
-              <span className="dark:text-primary"> Full Stack Developer</span> | MERN &amp; Next.js Specialist
+              <span className="dark:text-primary">{titles[titleIndex]}</span>
+              <span className="dark:text-primary animate-pulse">|</span>
             </h2>
 
             <p
@@ -63,12 +96,18 @@ const Hero: React.FC<HeroProps> = () => {
             text-[14px] 
             "
             >
-              I build fast, scalable, and modern web applications that solve real business problems.
+              I build fast, scalable, and modern web applications that solve
+              real business problems — from AI-powered platforms to SaaS
+              products and business websites.
             </p>
             <div className="flex flex-wrap items-center gap-6">
               <div className=" flex items-center gap-4  ">
-                <a href="#work" className="btn">View My Work</a>
-                <a href="#contact" className="btn">Hire Me</a>
+                <a href="#work" className="btn">
+                  View My Work
+                </a>
+                <a href="#contact" className="btn">
+                  Hire Me
+                </a>
               </div>
               <div className="flex gap-2  sm:ml-3 ">
                 <Link
@@ -110,6 +149,26 @@ const Hero: React.FC<HeroProps> = () => {
                 "
                 >
                   <SiFiverr className="text-sm md:text-[20px]" />
+                </Link>
+                <Link
+                  target="_blank"
+                  href="https://twitter.com/DevHasan_Rifat"
+                  className="
+                border-primary border-[1px] rounded-full text-primary p-2
+                hover:bg-primary hover:text-[#fff] text-xl
+                "
+                >
+                  <FaTwitter className="text-sm md:text-[20px]" />
+                </Link>
+                <Link
+                  target="_blank"
+                  href="https://www.facebook.com/Dev.Hasan.Rifat"
+                  className="
+                border-primary border-[1px] rounded-full text-primary p-2
+                hover:bg-primary hover:text-[#fff] text-xl
+                "
+                >
+                  <FaFacebookF className="text-sm md:text-[20px]" />
                 </Link>
               </div>
             </div>

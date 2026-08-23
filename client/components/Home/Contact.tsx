@@ -9,11 +9,32 @@ const Contact: React.FC<ContactProps> = () => {
     <section className="h-screen flex items-center mt-[200px] md:mt-0 md:mb-0">
       <div className="xl:container mx-auto px-[5%] py-[0.5%]">
         <div className="mt-[200px] md:mt-0">
+          <div className="text-center mb-10">
+            <h5
+              className="font-semibold text-primary 
+            text-base leading-9 capitalize mb-2"
+            >
+              Contact
+            </h5>
+            <h2
+              className="
+            xl:text-4xl
+            md:text-[32px] md:leading-[44px]
+            sm:text-[30px] sm:leading-[40px]
+            text-[24px] leading-[36px] 
+            dark:text-[#fff] text-secondary font-extrabold"
+            >
+              <span className="dark:text-primary"> Let&apos;s Work</span>{" "}
+              Together
+            </h2>
+          </div>
           <div className="p-16 dark:bg-[#0f1117]  bg-[#fff] grid grid-cols-1 lg:grid-cols-2 items-center  rounded-lg shadow-[0_0_50px_0_rgba(0,0,0,0.1)]">
             <div>
-              <h2 className="text-5xl dark:text-[#fff] text-[#121212] font-bold mb-10">
-                Let's get in touch
-              </h2>
+              <p className="dark:text-[#adb5bd] text-[#666] text-lg leading-7 mb-8">
+                Have a project in mind? I would love to hear about it. Whether
+                it is a new build, a bug fix, or an idea you want to bring to
+                life — let&apos;s talk.
+              </p>
               <div>
                 <div className="flex gap-5 items-center ">
                   <div className="p-5 rounded-xl shadow-[0_0_50px_0_rgba(0,0,0,0.1)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.1)] dark:bg-primary">
@@ -68,7 +89,7 @@ const Contact: React.FC<ContactProps> = () => {
                 </div>
                 <div className="mt-6 p-4 rounded-lg bg-primary/10 border border-primary/20">
                   <span className="text-primary font-semibold text-sm">
-                    Available for Remote Work Worldwide
+                    Open for Remote Work Worldwide
                   </span>
                 </div>
               </div>
@@ -80,7 +101,7 @@ const Contact: React.FC<ContactProps> = () => {
                     <input
                       className="appearance-none bg-transparent border-b border-red-500 w-full  mr-3 p-4 leading-tight focus:outline-none focus:bg-gray-200 dark:bg-[#181a1d] bg-[#f5f7f4] capitalize dark:placeholder-[#fff] placeholder-[#121212]"
                       type="text"
-                      placeholder="your full name"
+                      placeholder="Your Name"
                       aria-label="Full name"
                     />
                   </div>
@@ -90,18 +111,27 @@ const Contact: React.FC<ContactProps> = () => {
                     <input
                       className="appearance-none bg-transparent border-b border-red-500 w-full  mr-3 p-4 leading-tight focus:outline-none focus:bg-gray-200 dark:bg-[#181a1d] bg-[#f5f7f4] capitalize dark:placeholder-[#fff] placeholder-[#121212]"
                       type="email"
-                      placeholder="email address"
-                      aria-label="Full name"
+                      placeholder="Your Email"
+                      aria-label="Email"
+                    />
+                  </div>
+                </div>
+                <div className="flex flex-wrap -mx-3 mb-6">
+                  <div className="w-full px-3">
+                    <input
+                      className="appearance-none bg-transparent border-b border-red-500 w-full  mr-3 p-4 leading-tight focus:outline-none focus:bg-gray-200 dark:bg-[#181a1d] bg-[#f5f7f4] capitalize dark:placeholder-[#fff] placeholder-[#121212]"
+                      type="text"
+                      placeholder="Subject"
+                      aria-label="Subject"
                     />
                   </div>
                 </div>
                 <div className="flex flex-wrap -mx-3 mb-6">
                   <div className="w-full px-3">
                     <textarea
-                      rows={10}
+                      rows={8}
                       className="appearance-none bg-transparent border-b border-red-500 w-full  mr-3 p-4 focus:bg-gray-200 leading-tight focus:outline-none dark:bg-[#181a1d] bg-[#f5f7f4] dark:placeholder-[#fff] placeholder-[#121212]"
-                      // type={"text"}
-                      placeholder="your message"
+                      placeholder="Your Message"
                     />
                   </div>
                   <div className="flex justify-between w-full px-3">

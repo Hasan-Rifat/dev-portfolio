@@ -4,7 +4,6 @@ import React from "react";
 import html from "../../images/skill/html.svg";
 import css from "../../images/skill/css.svg";
 import tailwindCss from "../../images/skill/tailwindCss.svg";
-import bootstrap from "../../images/skill/bootstrap.svg";
 import javascript from "../../images/skill/javascript.svg";
 import typescript from "../../images/skill/typescript.svg";
 import react from "../../images/skill/react.svg";
@@ -34,155 +33,40 @@ type SkillsProps = {};
 
 const Skills: React.FC<SkillsProps> = () => {
   const frontendSkills = [
-    {
-      id: 1,
-      title: "react",
-      progress: "90",
-      img: react,
-    },
-    {
-      id: 2,
-      title: "nextjs",
-      progress: "88",
-      img: nextjs,
-    },
-    {
-      id: 3,
-      title: "typescript",
-      progress: "80",
-      img: typescript,
-    },
-    {
-      id: 4,
-      title: "javascript",
-      progress: "92",
-      img: javascript,
-    },
-    {
-      id: 5,
-      title: "tailwindcss",
-      progress: "90",
-      img: tailwindCss,
-    },
-    {
-      id: 6,
-      title: "Redux",
-      progress: "82",
-      img: redux,
-    },
+    { id: 1, title: "react", progress: "85", img: react },
+    { id: 2, title: "nextjs", progress: "80", img: nextjs },
+    { id: 3, title: "typescript", progress: "75", img: typescript },
+    { id: 4, title: "javascript", progress: "90", img: javascript },
+    { id: 5, title: "tailwindcss", progress: "85", img: tailwindCss },
+    { id: 6, title: "Redux", progress: "80", img: redux },
     { id: 7, title: "html", progress: "95", img: html },
-    { id: 8, title: "css", progress: "93", img: css },
+    { id: 8, title: "css", progress: "90", img: css },
   ];
 
   const backendSkills = [
-    {
-      id: 1,
-      title: "Nodejs",
-      progress: "85",
-      img: nodejs,
-    },
-    {
-      id: 2,
-      title: "Expressjs",
-      progress: "88",
-      img: expressjs,
-    },
-    {
-      id: 3,
-      title: "REST API",
-      progress: "90",
-      img: expressjs,
-    },
-    // {
-    //   id: 4,
-    //   title: "GraphQL",
-    //   progress: "72",
-    //   img: graphql,
-    // },
-    {
-      id: 5,
-      title: "Jwt",
-      progress: "82",
-      img: jwt,
-    },
-    // {
-    //   id: 6,
-    //   title: "Jest",
-    //   progress: "75",
-    //   img: jest,
-    // },
+    { id: 1, title: "Nodejs", progress: "75", img: nodejs },
+    { id: 2, title: "Expressjs", progress: "80", img: expressjs },
+    { id: 3, title: "REST API", progress: "85", img: expressjs },
+    { id: 4, title: "GraphQL", progress: "70", img: graphql },
+    { id: 5, title: "Jwt", progress: "75", img: jwt },
+    { id: 6, title: "Jest", progress: "70", img: jest },
   ];
 
   const databaseSkills = [
-    {
-      id: 1,
-      title: "MongoDB",
-      progress: "88",
-      img: mongodb,
-    },
-    {
-      id: 2,
-      title: "PostgreSQL",
-      progress: "82",
-      img: postgresql,
-    },
-    {
-      id: 3,
-      title: "Firebase",
-      progress: "80",
-      img: firebase,
-    },
-    {
-      id: 4,
-      title: "SQL",
-      progress: "78",
-      img: sql,
-    },
+    { id: 1, title: "MongoDB", progress: "85", img: mongodb },
+    { id: 2, title: "PostgreSQL", progress: "80", img: postgresql },
+    { id: 3, title: "Firebase", progress: "65", img: firebase },
+    { id: 4, title: "SQL", progress: "70", img: sql },
   ];
 
   const toolsSkills = [
-    {
-      id: 1,
-      title: "git",
-      progress: "92",
-      img: git,
-    },
-    // {
-    //   id: 2,
-    //   title: "docker",
-    //   progress: "78",
-    //   img: docker,
-    // },
-    // {
-    //   id: 3,
-    //   title: "aws",
-    //   progress: "80",
-    //   img: aws,
-    // },
-    {
-      id: 4,
-      title: "vercel",
-      progress: "92",
-      img: vercel,
-    },
-    {
-      id: 5,
-      title: "netlify",
-      progress: "88",
-      img: netlify,
-    },
-    {
-      id: 6,
-      title: "figma",
-      progress: "70",
-      img: figma,
-    },
-    {
-      id: 7,
-      title: "postman",
-      progress: "85",
-      img: postman,
-    },
+    { id: 1, title: "git", progress: "90", img: git },
+    { id: 2, title: "docker", progress: "70", img: docker },
+    { id: 3, title: "aws", progress: "65", img: aws },
+    { id: 4, title: "vercel", progress: "90", img: vercel },
+    { id: 5, title: "netlify", progress: "90", img: netlify },
+    { id: 6, title: "figma", progress: "65", img: figma },
+    { id: 7, title: "postman", progress: "85", img: postman },
   ];
   return (
     <section className="py-[100px] flex items-center  dark:bg-success bg-[#f8faf3]">
@@ -205,9 +89,7 @@ const Skills: React.FC<SkillsProps> = () => {
             {frontendSkills.map((skill) => (
               <div
                 className=" p-5 dark:bg-[#0f1117] bg-[#fcfcfc] rounded-2xl
-
               shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)]
-              
               flex items-center gap-5
               "
                 key={skill.id}
@@ -215,9 +97,7 @@ const Skills: React.FC<SkillsProps> = () => {
                 <div
                   className={`p-4 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full ${
                     skill.title.includes("tailwindcss") && "px-4 py-6"
-                  }
-                ${skill.title.includes("bootstrap") && "px-4 py-5"}
-                `}
+                  }`}
                 >
                   <Image
                     src={skill.img}
@@ -254,19 +134,13 @@ const Skills: React.FC<SkillsProps> = () => {
             {backendSkills.map((skill) => (
               <div
                 className=" p-5 dark:bg-[#0f1117] bg-[#fcfcfc] rounded-2xl
-
               shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)]
-              
               flex items-center gap-5
               "
                 key={skill.id}
               >
                 <div
-                  className={`p-3 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full ${
-                    skill.title.includes("tailwindcss") && "px-5 py-7"
-                  }
-                ${skill.title.includes("bootstrap") && "px-5 py-6"}
-                `}
+                  className={`p-3 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full`}
                 >
                   <Image
                     src={skill.img}
@@ -303,19 +177,13 @@ const Skills: React.FC<SkillsProps> = () => {
             {databaseSkills.map((skill) => (
               <div
                 className=" p-5 dark:bg-[#0f1117] bg-[#fcfcfc] rounded-2xl
-
               shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)]
-              
               flex items-center gap-5
               "
                 key={skill.id}
               >
                 <div
-                  className={`p-5 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full ${
-                    skill.title.includes("tailwindcss") && "px-5 py-7"
-                  }
-                ${skill.title.includes("bootstrap") && "px-5 py-6"}
-                `}
+                  className={`p-5 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full`}
                 >
                   <Image
                     src={skill.img}
@@ -352,19 +220,13 @@ const Skills: React.FC<SkillsProps> = () => {
             {toolsSkills.map((skill) => (
               <div
                 className=" p-5 dark:bg-[#0f1117] bg-[#fcfcfc] rounded-2xl
-
               shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)]
-              
               flex items-center gap-5
               "
                 key={skill.id}
               >
                 <div
-                  className={`p-5 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full ${
-                    skill.title.includes("tailwindcss") && "px-5 py-7"
-                  }
-                ${skill.title.includes("bootstrap") && "px-5 py-6"}
-                `}
+                  className={`p-5 shadow-[0_0_50px_0_rgba(196,206,213,0.3)]  dark:shadow-[0_0_20px_0_rgba(0,0,0,0.3)] bg-[#fff] rounded-full`}
                 >
                   <Image
                     src={skill.img}

@@ -12,45 +12,45 @@ const Services: React.FC<ServicesProps> = () => {
   const allService = [
     {
       id: 1,
-      title: "Discussion",
-      text: "to underhand the project requirement it's very important for me, for that i discuss with full details to related projects if needed i communicate by online meeting",
+      title: "Requirement Discussion",
+      text: "Understanding your project is my first priority. I discuss every detail with you — and if needed, I join online meetings to make sure we are on the same page before writing a single line of code.",
       icon: <GoCommentDiscussion />,
     },
     {
       id: 2,
-      title: "Planning",
-      text: "Then i create a plan for the this projects. Planning gives high potential to complete the project on time and also gives a clear idea about the project",
+      title: "Project Planning",
+      text: "Before starting, I create a clear plan with timeline and structure. Good planning ensures the project is delivered on time and meets every requirement.",
       icon: <SlCalender />,
     },
     {
       id: 3,
-      title: "Design",
-      text: "i give high priority to design. i design the project with a unique and modern design. i use the latest technology for design. A nice design can improve your business quality",
+      title: "UI/UX Design",
+      text: "I build clean, modern, and responsive designs that look great on all devices. Good design builds trust and improves your business quality.",
       icon: <CgWebsite />,
     },
     {
       id: 4,
-      title: "Coding",
-      text: "the website is built by web language that's way we need to code for every website. it's a very important part of the website. clean and developer friendly code is very important for me",
+      title: "Clean Coding",
+      text: "I write clean, maintainable, and developer-friendly code using the latest technologies. Every project is built with scalability and performance in mind.",
       icon: <FaFileCode />,
     },
     {
       id: 5,
-      title: "Submit for review",
-      text: "After complete the project i submit the project for review. if there is any problem i fix it. after that i submit the project for client review",
+      title: "Testing & Review",
+      text: "After development, I thoroughly test every feature before delivery. I fix all issues and make sure everything works perfectly before the final handoff.",
       icon: <VscFeedback />,
     },
     {
       id: 6,
-      title: "Launch",
-      text: "After client review i launch the project. i give full support for the project. if there is any problem i fix it. i give full support for the project",
+      title: "Launch & Support",
+      text: "I help you launch your project smoothly and provide full post-launch support. If any issue comes up, I am always available to fix it quickly.",
       icon: <MdRocketLaunch />,
     },
   ];
   return (
     <section
       id="services"
-      className="py-[100px] dark:bg-[#212428] bg-[#ebf1f6]" //
+      className="py-[100px] dark:bg-[#212428] bg-[#ebf1f6]"
     >
       <div className="xl:container mx-auto px-[5%] py-[0.5%]">
         <div className="md:flex lg:items-center justify-between lg:gap-[118px] ">
@@ -59,7 +59,7 @@ const Services: React.FC<ServicesProps> = () => {
               className="text-left font-semibold text-primary 
             text-base leading-9 capitalize"
             >
-              creative services
+              Services
             </h5>
             <h3
               className="
