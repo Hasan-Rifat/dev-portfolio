@@ -16,7 +16,8 @@ const AboutMe: React.FC<AboutMeProps> = () => {
   return (
     <section
       id="about"
-      className="py-[400px] h-screen flex items-center  border-b-[1px] dark:border-accent border-[#0000] dark:bg-success"
+      className="py-20 min-h-screen flex items-center border-b-[1px] dark:border-accent border-[#0000] dark:bg-[#212428]"
+      // className="py-[400px] h-screen flex items-center  border-b-[1px] dark:border-accent border-[#0000] dark:bg-success"
     >
       <div className="xl:container mx-auto px-[5%] py-[0.5%]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 ">
@@ -54,10 +55,10 @@ const AboutMe: React.FC<AboutMeProps> = () => {
                 applications for clients across different industries.
               </p>
               <p className="mb-4">
-                I specialize in the MERN stack and Next.js — creating
-                everything from AI-powered platforms to business websites and
-                SaaS applications. I have worked with clients from India,
-                Poland, and beyond to deliver production-ready web solutions.
+                I specialize in the MERN stack and Next.js — creating everything
+                from AI-powered platforms to business websites and SaaS
+                applications. I have worked with clients from India, Poland, and
+                beyond to deliver production-ready web solutions.
               </p>
               <p className="">
                 My goal is simple: understand what my client needs, build it
@@ -81,10 +82,7 @@ const AboutMe: React.FC<AboutMeProps> = () => {
               ))}
             </div>
             <div className="mt-6">
-              <a
-                href="#"
-                className="btn inline-flex items-center gap-2"
-              >
+              <a href="#" className="btn inline-flex items-center gap-2">
                 <FaDownload /> Download CV
               </a>
             </div>

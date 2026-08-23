@@ -41,7 +41,7 @@ const Hero: React.FC<HeroProps> = () => {
   return (
     <section
       id="home"
-      className={`h-screen flex items-center  border-b-[1px] dark:border-accent border-[#0000] dark:bg-[#212428] bg-[#ebf1f6] overflow-hidden`}
+      className={`min-h-screen sm:pt-0 sm:pb-0 pt-20 pb-10 flex items-center  border-b-[1px] dark:border-accent border-[#0000] dark:bg-[#212428] bg-[#ebf1f6] overflow-hidden`}
     >
       <div className="xl:container mx-auto px-[5%] py-[0.5%] ">
         <div className="md:grid md:grid-cols-8 gap-10 xl:gap-10 2xl:gap-20 md:items-center">
