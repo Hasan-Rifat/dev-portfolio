@@ -10,6 +10,10 @@ import three from "../../images/portfolio/3.png";
 import four from "../../images/portfolio/4.png";
 import five from "../../images/portfolio/5.png";
 import six from "../../images/portfolio/6.png";
+import seven from "../../images/portfolio/7.png";
+import eight from "../../images/portfolio/8.png";
+import nine from "../../images/portfolio/9.png";
+import ten from "../../images/portfolio/10.png";
 
 type WorkProps = {};
 
@@ -86,6 +90,65 @@ const Work: React.FC<WorkProps> = () => {
       img: six,
       githubClientUrl: "https://github.com/Hasan-Rifat/doctors-protal-client",
       githubServerUrl: "https://github.com/Hasan-Rifat/doctors-protal-server",
+    },
+    {
+      id: 7,
+      url: "https://www.bahumatgpt.in",
+      title: "BahumatGPT — Political AI Platform",
+      categories: ["AI"],
+      technology: ["Next.js", "Node.js", "OpenAI API", "Machine Learning"],
+      descriptions:
+        "An agentic AI platform for political consultancy firms. Tracks real-time voter sentiment, analyzes debates and speeches, and converts public opinion data into actionable political strategies and winning majorities.",
+      fullStack: true,
+      img: seven,
+      // githubClientUrl: "Private (Client Project)",
+    },
+    {
+      id: 8,
+      url: "https://www.rssgpt.in/en",
+      title: "RSSGPT — AI Ideology Research Platform",
+      categories: ["AI"],
+      technology: ["Next.js", "Node.js", "OpenAI API", "i18n"],
+      descriptions:
+        "A non-partisan academic AI platform for understanding and articulating RSS ideology. Users can explore political philosophy, craft narratives in a leader's tone, and access AI-powered historical and cultural analysis.",
+      fullStack: true,
+      img: eight,
+      // githubClientUrl: "Private (Client Project)",
+    },
+    {
+      id: 9,
+      url: "https://hiroz-predictive-engine.vercel.app",
+      title: "Hiroz Predictive Engine — AI Asset Analysis Tool",
+      categories: ["AI"],
+      technology: [
+        "Next.js",
+        "Claude API",
+        "GPT-3.5",
+        "Gemini Vision",
+        "Node.js",
+      ],
+      descriptions:
+        "A confidential AI-powered financial analysis dashboard for Hiroz Lux Capital. Analyzes collectible assets (watches, art, real estate) using multiple AI models to generate liquidity scores, risk matrices, and financing recommendations.",
+      fullStack: true,
+      img: nine,
+      // githubClientUrl: "Private (Client Project)",
+    },
+    {
+      id: 10,
+      url: "https://go.coffeecups.com.pl",
+      title: "CoffeeCups — B2B E-Commerce Platform",
+      categories: ["Business"],
+      technology: [
+        "Next.js",
+        "Node.js",
+        "PrestaShop Integration",
+        "Polish (i18n)",
+      ],
+      descriptions:
+        "A full B2B e-commerce platform for a Polish coffee cup brand. Features corporate ordering, laser engraving customization, bulk pricing tiers, B2B lead generation forms, and full EU delivery integration.",
+      fullStack: true,
+      img: ten,
+      // githubClientUrl: "Private (Client Project)",
     },
   ];
 
