@@ -28,7 +28,7 @@ const Contact: React.FC<ContactProps> = () => {
               Together
             </h2>
           </div>
-          <div className="p-16 dark:bg-[#0f1117]  bg-[#fff] grid grid-cols-1 lg:grid-cols-2 items-center  rounded-lg shadow-[0_0_50px_0_rgba(0,0,0,0.1)]">
+          <div className="p-16 dark:bg-[#0f1117]  bg-[#fff] grid grid-cols-1 lg:grid-cols-2 items-center  rounded-lg shadow-[0_0_50px_0_rgba(0,0,0,0.1)] gap-5">
             <div>
               <p className="dark:text-[#adb5bd] text-[#666] text-lg leading-7 mb-8">
                 Have a project in mind? I would love to hear about it. Whether

@@ -47,9 +47,9 @@ const Skills: React.FC<SkillsProps> = () => {
     { id: 1, title: "Nodejs", progress: "75", img: nodejs },
     { id: 2, title: "Expressjs", progress: "80", img: expressjs },
     { id: 3, title: "REST API", progress: "85", img: expressjs },
-    { id: 4, title: "GraphQL", progress: "70", img: graphql },
+    // { id: 4, title: "GraphQL", progress: "70", img: graphql },
     { id: 5, title: "Jwt", progress: "75", img: jwt },
-    { id: 6, title: "Jest", progress: "70", img: jest },
+    // { id: 6, title: "Jest", progress: "70", img: jest },
   ];
 
   const databaseSkills = [
@@ -61,8 +61,8 @@ const Skills: React.FC<SkillsProps> = () => {
 
   const toolsSkills = [
     { id: 1, title: "git", progress: "90", img: git },
-    { id: 2, title: "docker", progress: "70", img: docker },
-    { id: 3, title: "aws", progress: "65", img: aws },
+    // { id: 2, title: "docker", progress: "70", img: docker },
+    // { id: 3, title: "aws", progress: "65", img: aws },
     { id: 4, title: "vercel", progress: "90", img: vercel },
     { id: 5, title: "netlify", progress: "90", img: netlify },
     { id: 6, title: "figma", progress: "65", img: figma },
